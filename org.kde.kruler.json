@@ -21,8 +21,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kruler-26.08.3.tar.xz",
-                    "sha256": "fb3f017ab7c10113cbcc29f09948c1040468c6701f765fa46fb24591e0d4ce6b",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kruler-26.12.0.tar.xz",
+                    "sha256": "33abfc2cdd6f2ad9db28876b781b32fcc2f8e24492b9ad967ade6a7c1a25e8be",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
